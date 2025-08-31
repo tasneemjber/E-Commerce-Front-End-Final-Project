@@ -1,0 +1,111 @@
+.navbar-nav {
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    width: 100%;
+}
+
+.outer-box {
+    position: relative;
+    background-color: rgba(244, 244, 244, 0.1);
+    border-radius: 50px;
+    padding: 5px 15px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+    width: auto;
+}
+
+.navbar-nav .nav-link i {
+    margin-right: 4px;
+}
+
+.navbar-nav .nav-link {
+    color: black !important;
+    font-size: 14px;
+    transition: color 0.3s ease, background-color 0.3s ease;
+    display: inline-block;
+    padding: 8px 10px;
+    border-radius: 25px;
+    margin: 0 10px;
+    position: relative;
+    font-family: cursive;
+}
+
+.navbar-nav .nav-link:hover {
+    color: white !important;
+    background-color: #000000;
+    border-radius: 20px;
+}
+
+.navbar-nav .nav-link.active {
+    color: white !important;
+    background-color: #000000;
+    border-radius: 20px;
+}
+
+.navbar-nav .nav-link:not(.active):not(:hover) {
+    color: #d2d2d2;
+}
+
+.active-box {
+    position: absolute;
+    top: 50%;
+    left: 0;
+    width: 20%;
+    height: 30px;
+    background-color: rgba(255, 255, 255, 0.15);
+    border-radius: 50px;
+    transform: translateY(-50%);
+    transition: left 0.3s ease;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    pointer-events: none;
+    z-index: -1;
+    backdrop-filter: blur(100px);
+}
+
+.active-link-text {
+    color: white;
+    font-weight: bold;
+    font-size: 1rem;
+}
+
+.auth-links {
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    gap: 2px;
+    margin-left: 5px;
+}
+
+.auth-links .nav-link {
+    padding: 5px 10px;
+    margin: 0;
+}
+
+.navbar-brand {
+    display: flex;
+    align-items: center;
+    color: #000000;
+    font-size: 1.5rem;
+    font-weight: bold;
+    transition: color 0.3s ease;
+    font-family: Cursive;
+}
+
+.navbar-brand i {
+    font-size: 2rem;
+    margin-right: 8px;
+    color: #000000;
+}
+
+.navbar-brand:hover {
+    color: #d4d4d4;
+}
+
+.navbar-brand:hover i {
+    color: #d5d5d5;
+}
